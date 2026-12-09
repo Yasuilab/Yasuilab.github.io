@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/members/";
           },
-        },{id: "post-安井研究室へようこそ",
+        },{id: "post-前期勉強会",
+        
+          title: "前期勉強会",
+        
+        description: "前期勉強会の活動報告です。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/firstsemester-study-group/";
+          
+        },
+      },{id: "post-安井研究室へようこそ",
         
           title: "安井研究室へようこそ",
         
